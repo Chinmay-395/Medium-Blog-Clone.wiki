@@ -11,5 +11,9 @@ Welcome to the Medium-Blog-Clone wiki!
   6. Blog recommendation page
 * Creating a Frontend in Reactjs and React-hooks
   1. The entire UI would be inspired by "Medium" blog website
+
+## Notes
+1. The backlog is written in the Github Issues page
+2. All the tasks have been mentioned in the Github Projects page
  
 
